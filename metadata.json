@@ -1,0 +1,6 @@
+{
+  "name": "House Of Dentists",
+  "description": "Professional dental care clinic in Gulistan-e-Johar, Karachi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
